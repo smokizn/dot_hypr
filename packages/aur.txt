@@ -1,0 +1,10 @@
+# Browser
+zen-browser-bin
+
+# Launcher
+walker-bin
+
+# Emoji picker
+hypremoji
+
+# Your binary dependencies

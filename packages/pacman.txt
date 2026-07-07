@@ -1,0 +1,78 @@
+# Base
+git
+curl
+wget
+base-devel
+
+# Hyprland
+hyprland
+hyprlock
+hypridle
+hyprpaper
+xdg-desktop-portal-hyprland
+
+# Audio
+pipewire
+pipewire-pulse
+pipewire-alsa
+wireplumber
+pavucontrol
+playerctl
+
+# Wayland
+waybar
+wl-clipboard
+grim
+slurp
+wf-recorder
+
+# Terminal
+kitty
+
+# Launcher
+walker
+
+# File Manager
+thunar
+gvfs
+tumbler
+
+# Bluetooth
+bluez
+bluez-utils
+blueman
+
+# Network
+networkmanager
+
+# Brightness
+brightnessctl
+
+# Notifications
+dunst
+libnotify
+
+# Clipboard
+cliphist
+
+# Utilities
+jq
+fzf
+ripgrep
+fd
+btop
+fastfetch
+unzip
+zip
+p7zip
+rsync
+
+# Fonts
+ttf-jetbrains-mono-nerd
+noto-fonts
+noto-fonts-emoji
+ttf-font-awesome
+
+# Theme support
+papirus-icon-theme
+nwg-look

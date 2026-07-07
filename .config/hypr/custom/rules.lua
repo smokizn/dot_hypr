@@ -1,0 +1,5 @@
+hl.window_rule({ match = { class = "^(discord)$" }, workspace = "special:discord" })
+hl.window_rule({match = {class = "^(dev.musagy.hypremoji)$" }, float = true})
+hl.window_rule({match = {class = "^(dev.musagy.hypremoji)$" }, size = {"(monitor_w*0.45)", "(monitor_h*0.45)"} })
+hl.window_rule({match = {class = "^(dev.musagy.hypremoji)$" }, center = true})
+hl.window_rule({match = {class = "^(spotify)$" }, workspace = "special:spotify" })

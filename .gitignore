@@ -1,0 +1,11 @@
+*.bak
+*.save
+*.swp
+*.log
+
+.DS_Store
+Thumbs.db
+
+.config/waybar/bak/
+
+.cache/
